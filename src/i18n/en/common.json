@@ -1,0 +1,5 @@
+{
+  "operation_successful": "Operation successful",
+  "validation_failed": "Validation Failed",
+  "internal_server_error": "Internal server error"
+}

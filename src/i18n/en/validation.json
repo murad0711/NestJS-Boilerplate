@@ -1,0 +1,34 @@
+{
+  "register": {
+    "fullName": {
+      "isString": "Full name must be a string",
+      "isNotEmpty": "Full name is required"
+    },
+    "email": {
+      "isEmail": "Must be a valid email"
+    },
+    "phone": {
+      "isString": "Phone must be a string",
+      "isNotEmpty": "Phone is required",
+      "isGlobalPhone": "Must be a valid global phone number"
+    },
+    "password": {
+      "isString": "Password must be a string",
+      "minLength": "Password must be at least 6 characters"
+    }
+  },
+  "login": {
+    "emailOrPhone": {
+      "isString": "Email or Phone must be a string",
+      "isNotEmpty": "Email or Phone is required"
+    },
+    "password": {
+      "isString": "Password must be a string",
+      "isNotEmpty": "Password is required"
+    },
+    "rememberMe": {
+      "isBoolean": "Remember me must be a boolean",
+      "isNotEmpty": "Remember me is required"
+    }
+  }
+}
